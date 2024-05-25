@@ -44,4 +44,26 @@ it gets the ascii code of the key pressed and then moves based on that key.
 > there is still many other methods that explained with details in code comments.
 > if you need more details check them out.
 
+## cells
 
+this class just use in ```myMaze``` class and it is all related to the cell operations such as creating the cell
+
+setting the size of cells , drawing cells , coloring cells , drawing the path between cells and ...
+
+## myTimer
+
+this class creates a timer object and has some simple methods such as
+
+start , reset , pause , ...  and it use in ```myPanel``` class
+
+## user
+
+after finishing the game this class called and it sends game information such as username and time and etc 
+
+to the ```All.txt``` and write in it.
+
+then it creates an object of ```result``` class.
+
+## result
+
+it is a simple Frame that shows the game information such as username , date , time , etc
